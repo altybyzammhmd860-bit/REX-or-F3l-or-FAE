@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="/static/manifest.json"><link rel="stylesheet" href="/static/style.css">
+  <title>REX OR F3l OR FAE</title>
+</head>
+<body>
+<header>
+  <div class="crown">♛</div>
+  <h1>𝐑𝐄𝐗 𝐎𝐑 𝐅3𝐥 𝐎𝐑 𝐅𝐀𝐄</h1>
+  <p>DISCORD SERVER MANAGER</p>
+</header>
+<main>
+  <section class="panel">
+    <h2>تسجيل دخول الإدارة</h2>
+    <p class="muted">أدخل رمز لوحة الإدارة الذي ضبطته في الاستضافة.</p>
+    <input id="key" type="password" placeholder="رمز الدخول">
+    <button onclick="login()">دخول</button>
+  </section>
+  <section class="panel">
+    <div class="line"><h2>معلومات السيرفر</h2><button class="secondary" onclick="loadChannels()">تحديث الرومات</button></div>
+    <p class="muted">السيرفر المحدد في إعدادات الاستضافة</p>
+    <select id="channels"><option value="">سجّل الدخول ثم حدّث الرومات</option></select>
+  </section>
+  <section class="panel">
+    <h2>إدارة الرومات</h2>
+    <label>الاسم الجديد للروم المحدد</label>
+    <input id="newName" maxlength="100" placeholder="اكتب الاسم الجديد">
+    <button onclick="renameChannel()">معاينة ثم تغيير الاسم</button>
+  </section>
+  <section class="panel">
+    <h2>رسالة الإعلان</h2>
+    <label>ترسل إلى الروم المحدد فقط</label>
+    <textarea id="message" maxlength="2000" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
+    <button onclick="announce()">إرسال الرسالة</button>
+  </section>
+  <div id="status" role="status"></div>
+</main>
+<footer><span>♛</span><b>REX OR F3l OR FAE</b><small>Power • Control • Manage</small></footer>
+<script src="/static/app.js"></script>
+</body></html>
